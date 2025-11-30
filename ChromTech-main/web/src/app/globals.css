@@ -1,0 +1,248 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+
+.navbar {
+  width: 75%;
+  margin: 0 auto;
+  padding: 20px 0;
+  transition: top 0.3s ease;
+}
+
+.navbar.with-headline {
+  margin-top: 40px;
+}
+
+.navbar.no-headline {
+  margin-top: 0;
+}
+
+.hamburger {
+  display: none;
+}
+
+.hamburger.show {
+  display: block;
+  transition: 0.3s ease-in;
+}
+
+.hamburger span {
+  display: block;
+  margin: 7px;
+  width: 25px;
+  height: 2.5px;
+  background: #000;
+}
+
+.main-nav {
+  background: #fff;
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar input {
+  background: #fff;
+  border: 1px solid #d2d2d2;
+  border-radius: 24px;
+  color: #969696;
+  outline: none;
+  padding: 10px 12px 10px 45px;
+  width: 100%;
+}
+
+.navbar input::placeholder {
+  font-size: 16px;
+}
+
+.search-bar {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+  max-width: 500px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+.sub-nav {
+  width: 78%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.sub-nav ul li a {
+  text-decoration: none;
+  color: hsl(0, 1%, 19%);
+  font-weight: 600;
+}
+
+.sub-nav ul li {
+  padding: 15px 10px;
+  list-style-type: none;
+  font-size: 16px;
+}
+
+@media screen and (max-width: 1300px) {
+  .navbar,
+  .sub-nav {
+    width: 85%;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .navbar,
+  .sub-nav {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 1150px) {
+  .navbar,
+  .sub-nav {
+    width: 95%;
+  }
+}
+
+@media screen and (max-width: 950px) {
+  .navbar .header-btn {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .sub-nav {
+    display: none;
+  }
+  .sub-nav.active {
+    display: block;
+  }
+  .sub-nav.active ul {
+    display: block;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    width: 100%;
+    padding-bottom: 0;
+  }
+  .search-bar {
+    margin-top: 20px;
+    width: 100%;
+  }
+  .main-nav {
+    flex-direction: column;
+    padding-bottom: 5px;
+  }
+  .hamburger {
+    width: 90%;
+    justify-content: start;
+    display: block;
+  }
+  .sub-nav ul {
+    display: none;
+  }
+  .sub-nav ul li {
+    margin: 0 20px;
+    border-bottom: 1px solid #d2d2d2;
+  }
+
+  .sub-nav ul li a {
+    color: #4e4e4e;
+    font-weight: 300;
+  }
+
+  .nav-sign {
+    display: none;
+  }
+
+  .sub-nav.active {
+    background: rgba(0, 0, 0, 0.6);
+    position: fixed;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    z-index: 3 !important;
+  }
+  .chat-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+
+  .messages {
+    margin-bottom: 20px;
+  }
+
+  input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+
+  .sub-nav.active .sub-nav-menu {
+    width: 80%;
+    background: white;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+}
+.background {
+  background: linear-gradient(rgba(7, 7, 7, 0.5), rgba(11, 11, 11, 0.5)),
+    url("../assets/images/contact.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bgAboutus {
+  background: linear-gradient(rgba(15, 15, 15, 0.5), rgba(18, 18, 18, 0.5)),
+    url("../assets/images/about.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 4px 4px 4px 4px;
+}
+.bgBlog {
+  background: linear-gradient(rgba(15, 15, 15, 0.5), rgba(18, 18, 18, 0.5)),
+    url("../assets/images/blog.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 4px 4px 4px 4px;
+}
+.bgResources {
+  background: linear-gradient(rgba(15, 15, 15, 0.5), rgba(18, 18, 18, 0.5)),
+    url("../assets/images/resource.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 4px 4px 4px 4px;
+}
